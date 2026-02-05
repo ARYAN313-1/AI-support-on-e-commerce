@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VISTA | Fashion & Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <div class="topbar-left">Free delivery on orders over &#8377;999</div>
+    <div class="topbar-right">Download app · Track order · Gift cards</div>
+  </header>
+
+  <nav class="nav" id="top">
+    <div class="brand">VISTA</div>
+    <ul class="nav-links">
+      <li data-link="women">Women</li>
+      <li data-link="men">Men</li>
+      <li data-link="kids">Kids</li>
+      <li data-link="beauty">Beauty</li>
+      <li data-link="home">Home</li>
+      <li data-link="studio">Studio</li>
+    </ul>
+    <div class="nav-actions">
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="Search for dresses, sneakers, bags..." />
+      </div>
+      <button class="icon-btn" id="wishlistBtn">Wishlist <span id="wishlistCount">0</span></button>
+      <button class="icon-btn cart" id="cartBtn">Cart <span id="cartCount">0</span></button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="tag">Spring Studio Drop</p>
+      <h1>Street-ready silhouettes with a polished finish.</h1>
+      <p class="subtitle">Curated edits inspired by Mumbai’s fashion districts. Limited runs, bold textures, lightweight comfort.</p>
+      <div class="hero-actions">
+        <button class="btn primary" data-filter="women">Shop Women</button>
+        <button class="btn ghost" data-link="studio">Explore Studio</button>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span>2,400+</span>
+          <p>New arrivals</p>
+        </div>
+        <div>
+          <span>48 hrs</span>
+          <p>Express delivery</p>
+        </div>
+        <div>
+          <span>120+</span>
+          <p>Premium labels</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="lookbook">
+        <div class="lookbook-card">
+          <p class="label">Look of the week</p>
+          <h3>Ivory blazer · Linen co-ord · Sling heels</h3>
+          <p class="price">From &#8377;1,599</p>
+          <button class="btn dark">Shop the look</button>
+        </div>
+        <div class="lookbook-photo"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chips">
+    <button class="chip active" data-filter="all">Trending now</button>
+    <button class="chip" data-filter="festive">Festive fits</button>
+    <button class="chip" data-filter="sneaker">Sneaker drops</button>
+    <button class="chip" data-filter="work">Work edit</button>
+    <button class="chip" data-filter="beauty">Beauty sets</button>
+    <button class="chip" data-filter="home">Home living</button>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-head">
+      <h2>Categories to shop</h2>
+      <p>Swipe-worthy edits to match every mood.</p>
+    </div>
+    <div class="category-grid">
+      <button class="category-card" data-filter="ethnic">Ethnic Wear</button>
+      <button class="category-card" data-filter="streetwear">Streetwear</button>
+      <button class="category-card" data-filter="footwear">Footwear</button>
+      <button class="category-card" data-filter="beauty">Beauty</button>
+      <button class="category-card" data-filter="accessories">Accessories</button>
+      <button class="category-card" data-filter="home">Home</button>
+    </div>
+  </section>
+
+  <section class="section alt" id="spotlight">
+    <div class="section-head">
+      <h2>Today’s spotlight</h2>
+      <p>Handpicked pieces with a premium finish.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card" data-product data-name="Satin Wrap Dress" data-price="1499" data-category="women" data-tags="dress,satin,party,evening,work">
+        <div class="product-photo one"></div>
+        <div class="product-info">
+          <h3>Satin Wrap Dress</h3>
+          <p>Urban Lane · Coral</p>
+          <div class="product-meta">
+            <span>&#8377;1,499</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product data-name="Chunky Trainer" data-price="2299" data-category="footwear" data-tags="sneaker,trainer,streetwear,sport">
+        <div class="product-photo two"></div>
+        <div class="product-info">
+          <h3>Chunky Trainer</h3>
+          <p>Pulse · White/Teal</p>
+          <div class="product-meta">
+            <span>&#8377;2,299</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product data-name="Cotton Co-ord Set" data-price="1899" data-category="women" data-tags="coord,cotton,casual,summer">
+        <div class="product-photo three"></div>
+        <div class="product-info">
+          <h3>Cotton Co-ord Set</h3>
+          <p>Verve · Sand</p>
+          <div class="product-meta">
+            <span>&#8377;1,899</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product data-name="Chain Mini Bag" data-price="1099" data-category="accessories" data-tags="bag,accessory,party">
+        <div class="product-photo four"></div>
+        <div class="product-info">
+          <h3>Chain Mini Bag</h3>
+          <p>Nina & Co · Jet Black</p>
+          <div class="product-meta">
+            <span>&#8377;1,099</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product data-name="Jacquard Kurta Set" data-price="2699" data-category="ethnic" data-tags="kurta,ethnic,festive">
+        <div class="product-photo five"></div>
+        <div class="product-info">
+          <h3>Jacquard Kurta Set</h3>
+          <p>Aria · Garnet</p>
+          <div class="product-meta">
+            <span>&#8377;2,699</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="product-card" data-product data-name="Silk Blend Shirt" data-price="1299" data-category="men" data-tags="shirt,silk,formal,work">
+        <div class="product-photo six"></div>
+        <div class="product-info">
+          <h3>Silk Blend Shirt</h3>
+          <p>Linea · Champagne</p>
+          <div class="product-meta">
+            <span>&#8377;1,299</span>
+            <div class="product-actions">
+              <button class="btn tiny add-to-cart">Add</button>
+              <button class="icon-btn tiny wishlist-btn" data-wishlist>&#9825;</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="studio">
+    <div class="banner">
+      <div>
+        <h2>Studio Members get early access</h2>
+        <p>Unlock limited drops, faster delivery, and surprise styling gifts.</p>
+      </div>
+      <button class="btn dark" id="joinStudioBtn">Join studio</button>
+    </div>
+  </section>
+
+  <section class="section alt" id="editorial">
+    <div class="section-head">
+      <h2>Editors’ picks</h2>
+      <p>Outfits that move from desk to dance floor.</p>
+    </div>
+    <div class="editorial-grid">
+      <div class="editorial-card">
+        <div class="editorial-photo one"></div>
+        <div>
+          <h3>Monochrome layers</h3>
+          <p>Clean lines and crisp tailoring for statement weekdays.</p>
+        </div>
+      </div>
+      <div class="editorial-card">
+        <div class="editorial-photo two"></div>
+        <div>
+          <h3>Soft glam beauty kit</h3>
+          <p>Everything you need for a sunkissed finish.</p>
+        </div>
+      </div>
+      <div class="editorial-card">
+        <div class="editorial-photo three"></div>
+        <div>
+          <h3>Weekend carry-alls</h3>
+          <p>Mini totes, maxi impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div>
+      <h3>VISTA</h3>
+      <p>Premium fashion marketplace. Curated for the style-first shopper.</p>
+    </div>
+    <div class="footer-links">
+      <span>Customer care</span>
+      <span>Returns</span>
+      <span>Shipping</span>
+      <span>Gift cards</span>
+      <span>About</span>
+    </div>
+    <p class="footer-note">© 2026 VISTA. All rights reserved.</p>
+  </footer>
+
+  <button class="support-toggle" id="supportToggle">AI Support Service</button>
+  <div class="support-panel" id="supportPanel">
+    <div class="support-header">
+      <div>
+        <strong>AI Support Service</strong>
+        <span>Ask about orders, returns, sizing, or recommendations</span>
+      </div>
+      <button class="icon-btn" id="supportClose">Close</button>
+    </div>
+    <div class="support-body" id="chat"></div>
+    <div class="support-input">
+      <input type="text" id="msg" placeholder="Ask about orders, returns, or suggestions..." />
+      <button class="btn primary small" id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <div class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="icon-btn" data-close="cart">Close</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div>
+        <strong>Total</strong>
+        <span id="cartTotal">&#8377;0</span>
+      </div>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+
+  <div class="drawer" id="wishlistDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Wishlist</h3>
+      <button class="icon-btn" data-close="wishlist">Close</button>
+    </div>
+    <div class="drawer-body" id="wishlistItems"></div>
+  </div>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Product</h3>
+        <button class="icon-btn" data-close="modal">Close</button>
+      </div>
+      <p id="modalMeta" class="muted"></p>
+      <p id="modalTags" class="muted"></p>
+      <div class="modal-actions">
+        <button class="btn primary" id="modalAddCart">Add to cart</button>
+        <button class="btn ghost" id="modalAddWish">Add to wishlist</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
